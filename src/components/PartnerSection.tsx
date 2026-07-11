@@ -56,7 +56,7 @@ export default function PartnerSection() {
               alt=""
               className="w-10 h-10 rounded-full object-cover"
             />
-            Написать Максату
+            Написать Ақселеу
           </Button>
         </div>
       </div>

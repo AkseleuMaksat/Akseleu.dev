@@ -2,7 +2,6 @@ import Button from './components/Button';
 import TestimonialSection from './components/TestimonialSection';
 import PricingSection from './components/PricingSection';
 import TestimonialCarousel from './components/TestimonialCarousel';
-import ProjectsSection from './components/ProjectsSection';
 import PartnerSection from './components/PartnerSection';
 import Footer from './components/Footer';
 import CopyrightBar from './components/CopyrightBar';
@@ -36,7 +35,7 @@ function Hero() {
         className={`font-mono text-xs md:text-sm text-[#051A24] mb-2 ${fadeClass(inView)}`}
         style={{ animationDelay: '0.2s' }}
       >
-        Студия Максата Акселеу
+        Креативная студия Ақселеу
       </p>
       <h2
         className={`text-[32px] md:text-[40px] lg:text-[44px] leading-[1.1] text-[#0D212C] tracking-tight whitespace-nowrap ${fadeClass(inView)}`}
@@ -65,8 +64,8 @@ function Hero() {
         style={{ animationDelay: '0.5s' }}
       >
         <Button href={TELEGRAM}>Написать мне</Button>
-        <Button href="#projects" variant="secondary">
-          Смотреть проекты
+        <Button href="#reviews" variant="secondary">
+          Что говорят клиенты
         </Button>
       </div>
     </section>
@@ -100,7 +99,6 @@ export default function App() {
       <TestimonialSection />
       <PricingSection />
       <TestimonialCarousel />
-      <ProjectsSection />
       <PartnerSection />
       <Footer />
       <CopyrightBar />

@@ -45,7 +45,7 @@ export default function TestimonialSection() {
         Я делаю <span className="font-serif">сайты</span>, с которыми сам хотел бы работать
       </blockquote>
       <p className={`mt-5 italic text-sm text-[#273C46] ${fadeClass(inView)}`} style={{ animationDelay: '0.3s' }}>
-        Максат Акселеу
+        Ақселеу Мақсат
       </p>
       <div
         className={`mt-8 flex items-center justify-center gap-8 font-medium text-slate-900 ${fadeClass(inView)}`}

@@ -9,7 +9,7 @@ export default function Footer() {
       <div className="flex items-start gap-8">
         <ArrowUpRight className="w-5 h-5 text-[#051A24] mt-1" />
         <ul className="flex flex-col gap-2">
-          <li><a href="#projects" className="text-base text-[#051A24] hover:opacity-70 transition-opacity">Проекты</a></li>
+          <li><a href="#top" className="text-base text-[#051A24] hover:opacity-70 transition-opacity">Главная</a></li>
           <li><a href="#reviews" className="text-base text-[#051A24] hover:opacity-70 transition-opacity">Отзывы</a></li>
           <li><a href={TELEGRAM} className="text-base text-[#051A24] hover:opacity-70 transition-opacity">Контакты</a></li>
         </ul>

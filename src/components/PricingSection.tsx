@@ -21,7 +21,7 @@ export default function PricingSection() {
           <p className="text-sm text-[#E0EBF0]">за проект</p>
           <div className="mt-8 flex flex-col sm:flex-row gap-3">
             <Button href={TELEGRAM}>Написать мне</Button>
-            <Button href="#projects" variant="secondary">
+            <Button href="#reviews" variant="secondary">
               Как это работает
             </Button>
           </div>
