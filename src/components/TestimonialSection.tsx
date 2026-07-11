@@ -47,19 +47,11 @@ export default function TestimonialSection() {
       <p className={`mt-5 italic text-sm text-[#273C46] ${fadeClass(inView)}`} style={{ animationDelay: '0.3s' }}>
         Ақселеу Мақсат
       </p>
-      <div
-        className={`mt-8 flex items-center justify-center gap-8 font-medium text-slate-900 ${fadeClass(inView)}`}
-        style={{ animationDelay: '0.4s' }}
-      >
-        <span className="text-2xl">Halyk</span>
-        <span className="text-2xl">Ainura</span>
-        <span className="text-2xl">JARYQ</span>
-      </div>
       <div ref={imgWrap} className={`mt-12 flex justify-center ${fadeClass(inView)}`} style={{ animationDelay: '0.5s' }}>
         <img
-          src="/cashmaks-home.png"
-          alt="CashMAks — приложение студии"
-          className="w-full max-w-xs rounded-2xl shadow-lg"
+          src="https://motionsites.ai/assets/hero-aethera-preview-DknSlcTa.gif"
+          alt="Пример сайта студии"
+          className="w-full max-w-md rounded-2xl shadow-lg"
           style={{ transform: `translateY(${offset * -0.25}px)`, willChange: 'transform' }}
           loading="lazy"
         />
