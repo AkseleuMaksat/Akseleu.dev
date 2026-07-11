@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Максат Акселеу — Я делаю сайты</title>
+  <meta name="description" content="Разработчик из Казахстана. Делаю лендинги, сайты-визитки и персональные страницы, которые приводят клиентов. RU / KZ / EN, онлайн-запись, WhatsApp-интеграции.">
+  <meta property="og:title" content="Максат Акселеу — Я делаю сайты">
+  <meta property="og:description" content="Лендинги и сайты под ключ: дизайн, анимации, онлайн-запись, WhatsApp. Живые проекты в портфолио.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230a0a0c'/><text x='50' y='68' font-size='52' font-family='Arial' font-weight='bold' fill='%233b82f6' text-anchor='middle'>A</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="spotlight" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- ===== NAV ===== -->
+  <header class="nav" id="top">
+    <div class="nav__inner">
+      <a href="#top" class="nav__logo" aria-label="akseleu.dev">
+        <span class="nav__logo-mark">A</span>
+        <span class="nav__logo-text">akseleu<span class="accent">.dev</span></span>
+      </a>
+      <nav class="nav__links" aria-label="Меню">
+        <a href="#work" data-i18n="nav.work">Работы</a>
+        <a href="#services" data-i18n="nav.services">Услуги</a>
+        <a href="#about" data-i18n="nav.about">Обо мне</a>
+      </nav>
+      <div class="lang" role="group" aria-label="Тіл / Язык / Language">
+        <button type="button" class="lang__btn is-active" data-lang="ru">RU</button>
+        <button type="button" class="lang__btn" data-lang="kk">KZ</button>
+        <button type="button" class="lang__btn" data-lang="en">EN</button>
+      </div>
+      <a href="#contact" class="btn btn--sm btn--primary nav__cta" data-i18n="nav.cta">Обсудить проект</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== HERO ===== -->
+    <section class="hero">
+      <div class="container">
+        <p class="hero__hello reveal"><span class="pulse-dot" aria-hidden="true"></span><span data-i18n="hero.badge">Открыт к новым проектам</span></p>
+        <h1 class="hero__title">
+          <span class="reveal d1" data-i18n="hero.t1">Я делаю</span>
+          <span class="hero__title-accent reveal d2"><span data-i18n="hero.t2">сайты</span><span class="cursor-blink">_</span></span>
+        </h1>
+        <p class="hero__sub reveal d3" data-i18n="hero.sub">которые нравятся людям и приводят клиентов. Лендинги, визитки и персональные страницы — от идеи до запуска.</p>
+        <div class="hero__actions reveal d4">
+          <a href="#work" class="btn btn--primary">
+            <span data-i18n="hero.b1">Смотреть работы</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg>
+          </a>
+          <a href="#contact" class="btn btn--ghost" data-i18n="hero.b2">Написать мне</a>
+        </div>
+        <dl class="hero__stats reveal d5">
+          <div><dt>8+</dt><dd data-i18n="hero.s1">проектов сделано</dd></div>
+          <div><dt>3</dt><dd data-i18n="hero.s2">языка: RU · KZ · EN</dd></div>
+          <div><dt data-i18n="hero.s3v">24ч</dt><dd data-i18n="hero.s3">отвечаю быстро</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ===== WORK ===== -->
+    <section class="section" id="work">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="section__label" data-i18n="work.label">// работы</p>
+          <h2 class="section__title" data-i18n="work.title">Избранные проекты</h2>
+        </div>
+
+        <div class="work-grid">
+          <!-- Ainura (live) -->
+          <a href="https://aksproject.vercel.app" target="_blank" rel="noopener" class="card card--wide reveal">
+            <div class="card__preview card__preview--ainura" aria-hidden="true">
+              <div class="mock mock--ainura">
+                <div class="mock__bar"><i></i><i></i><i></i></div>
+                <div class="mock__body">
+                  <div class="mock__line mock__line--title"></div>
+                  <div class="mock__line w60"></div>
+                  <div class="mock__btn"></div>
+                </div>
+              </div>
+            </div>
+            <div class="card__info">
+              <div class="card__tags">
+                <span class="tag tag--live"><span class="pulse-dot" aria-hidden="true"></span><span data-i18n="tag.live">в продакшене</span></span>
+                <span class="tag" data-i18n="tag.landing">лендинг</span>
+              </div>
+              <h3 class="card__title" data-i18n="ainura.title">Ainura — салон красоты</h3>
+              <p class="card__desc" data-i18n="ainura.desc">Двуязычный лендинг (RU/KZ) с онлайн-записью: заявка улетает в базу и приходит владельцу в WhatsApp. Реальный работающий бизнес-инструмент.</p>
+              <span class="card__link"><span data-i18n="link.open">Открыть сайт</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+              </span>
+            </div>
+          </a>
+
+          <!-- JARYQ Travel (live) -->
+          <a href="https://jaryq-travels.vercel.app" target="_blank" rel="noopener" class="card card--wide reveal">
+            <div class="card__preview card__preview--jaryq" aria-hidden="true">
+              <div class="mock mock--jaryq">
+                <div class="mock__sun"></div>
+                <div class="mock__balloon"><i></i></div>
+                <div class="mock__balloon mock__balloon--far"><i></i></div>
+              </div>
+            </div>
+            <div class="card__info">
+              <div class="card__tags">
+                <span class="tag tag--live"><span class="pulse-dot" aria-hidden="true"></span><span data-i18n="tag.live">в продакшене</span></span>
+                <span class="tag" data-i18n="tag.tourism">туризм</span>
+              </div>
+              <h3 class="card__title" data-i18n="jaryq.title">JARYQ Travel — туры в Турцию</h3>
+              <p class="card__desc" data-i18n="jaryq.desc">Лендинг турагентства: видео-хиро, 4 направления с видео, карта маршрута, 3D-полёт над Турцией, календарь вылетов и бронирование в WhatsApp.</p>
+              <span class="card__link"><span data-i18n="link.open">Открыть сайт</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+              </span>
+            </div>
+          </a>
+
+          <!-- Old Spice (live) -->
+          <a href="https://old-spice-one.vercel.app" target="_blank" rel="noopener" class="card reveal">
+            <div class="card__preview card__preview--spice" aria-hidden="true">
+              <div class="mock mock--spice">
+                <div class="mock__spot"></div>
+                <div class="mock__product"></div>
+                <div class="mock__line mock__line--title w50"></div>
+              </div>
+            </div>
+            <div class="card__info">
+              <div class="card__tags"><span class="tag tag--live"><span class="pulse-dot" aria-hidden="true"></span><span data-i18n="tag.online">онлайн</span></span><span class="tag">e-commerce</span></div>
+              <h3 class="card__title" data-i18n="spice.title">Old Spice — магазин</h3>
+              <p class="card__desc" data-i18n="spice.desc">Анимированный магазин с курсором-прожектором — как на этой странице. Двигайте мышкой, это оттуда.</p>
+              <span class="card__link"><span data-i18n="link.demo">Открыть демо</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+              </span>
+            </div>
+          </a>
+
+          <!-- CashMAks -->
+          <div class="card card--wide reveal">
+            <div class="card__preview card__preview--cash" aria-hidden="true">
+              <div class="mock mock--cash">
+                <div class="mock__phone">
+                  <div class="mock__balance"></div>
+                  <div class="mock__coins">
+                    <i></i><i></i><i></i><i></i>
+                    <i></i><i></i><i></i><i></i>
+                  </div>
+                </div>
+                <span class="mock__coin-float"></span>
+                <span class="mock__coin-float mock__coin-float--2"></span>
+              </div>
+            </div>
+            <div class="card__info">
+              <div class="card__tags"><span class="tag" data-i18n="tag.mobile">мобильное приложение</span><span class="tag">Flutter</span></div>
+              <h3 class="card__title" data-i18n="cash.title">CashMAks — финансовый трекер</h3>
+              <p class="card__desc" data-i18n="cash.desc">Приложение учёта финансов в стиле CoinKeeper: монетки-категории, перетаскивание для транзакций, бюджеты, облачный бэкап. Работает на iPhone и Android.</p>
+            </div>
+          </div>
+
+          <!-- Karlygash -->
+          <div class="card reveal">
+            <div class="card__preview card__preview--train" aria-hidden="true">
+              <div class="mock mock--train">
+                <div class="mock__window"><div class="mock__landscape"></div></div>
+                <div class="mock__line mock__line--title w40"></div>
+              </div>
+            </div>
+            <div class="card__info">
+              <div class="card__tags"><span class="tag" data-i18n="tag.cinema">кино-лендинг</span><span class="tag">EN/RU/KZ</span></div>
+              <h3 class="card__title">Karlygash Train</h3>
+              <p class="card__desc" data-i18n="train.desc">Кинематографичный лендинг с видео-героем и «окном поезда»: 4 сезона пейзажей на трёх языках.</p>
+            </div>
+          </div>
+
+          <!-- AksBank -->
+          <div class="card reveal">
+            <div class="card__preview card__preview--bank" aria-hidden="true">
+              <div class="mock mock--bank">
+                <div class="mock__glass">
+                  <div class="mock__line w70"></div>
+                  <div class="mock__input"></div>
+                  <div class="mock__input"></div>
+                  <div class="mock__btn mock__btn--full"></div>
+                </div>
+              </div>
+            </div>
+            <div class="card__info">
+              <div class="card__tags"><span class="tag" data-i18n="tag.webapp">веб-приложение</span><span class="tag">glassmorphism</span></div>
+              <h3 class="card__title">AksBank</h3>
+              <p class="card__desc" data-i18n="bank.desc">Тёмный интерфейс входа в банковское приложение: стекло, глубина и аккуратная типографика.</p>
+            </div>
+          </div>
+
+          <!-- AksDental -->
+          <div class="card reveal">
+            <div class="card__preview card__preview--dental" aria-hidden="true">
+              <div class="mock mock--dental">
+                <div class="mock__bar"><i></i><i></i><i></i></div>
+                <div class="mock__body">
+                  <div class="mock__line mock__line--title w70"></div>
+                  <div class="mock__chips"><i></i><i></i><i></i></div>
+                  <div class="mock__btn"></div>
+                </div>
+              </div>
+            </div>
+            <div class="card__info">
+              <div class="card__tags"><span class="tag tag--wip" data-i18n="tag.wip">в разработке</span><span class="tag" data-i18n="tag.landing">лендинг</span></div>
+              <h3 class="card__title" data-i18n="dental.title">AksDental — стоматология</h3>
+              <p class="card__desc" data-i18n="dental.desc">Лендинг клиники с записью на приём: услуги, врачи, прайс и форма заявки.</p>
+            </div>
+          </div>
+
+          <!-- Personal pages -->
+          <div class="card reveal">
+            <div class="card__preview card__preview--invite" aria-hidden="true">
+              <div class="mock mock--invite">
+                <div class="mock__heart">
+                  <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                </div>
+                <div class="mock__line mock__line--title w60"></div>
+                <div class="mock__line w40"></div>
+              </div>
+            </div>
+            <div class="card__info">
+              <div class="card__tags"><span class="tag" data-i18n="tag.personal">персональные</span><span class="tag" data-i18n="tag.surprise">сюрприз</span></div>
+              <h3 class="card__title" data-i18n="invite.title">Страницы-приглашения</h3>
+              <p class="card__desc" data-i18n="invite.desc">Личные страницы-сюрпризы: приглашение на свидание с музыкой, анимациями и выбором времени. Подарок, который запоминают.</p>
+            </div>
+          </div>
+
+          <!-- NUX CRM -->
+          <div class="card reveal">
+            <div class="card__preview card__preview--nux" aria-hidden="true">
+              <div class="mock mock--nux">
+                <div class="mock__side"><i></i><i></i><i></i><i></i></div>
+                <div class="mock__table">
+                  <div class="mock__line mock__line--title w50"></div>
+                  <div class="mock__row"></div>
+                  <div class="mock__row"></div>
+                  <div class="mock__row"></div>
+                </div>
+              </div>
+            </div>
+            <div class="card__info">
+              <div class="card__tags"><span class="tag">CRM</span><span class="tag">full-stack</span></div>
+              <h3 class="card__title" data-i18n="nux.title">NUX — CRM для производства</h3>
+              <p class="card__desc" data-i18n="nux.desc">Система управления заказами на распил мебельных панелей: Java-бэкенд, авторизация, роли, файлы, интерфейс на казахском и русском.</p>
+            </div>
+          </div>
+
+          <!-- CTA card -->
+          <a href="#contact" class="card card--cta reveal">
+            <div class="cta-card">
+              <h3 class="cta-card__title" data-i18n="cta.title">Здесь может быть ваш проект</h3>
+              <p class="cta-card__sub" data-i18n="cta.sub">Лендинг, магазин, CRM или страница-сюрприз — расскажите идею, и обсудим.</p>
+              <span class="btn btn--primary"><span data-i18n="cta.btn">Обсудить идею</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SERVICES ===== -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="section__label" data-i18n="services.label">// услуги</p>
+          <h2 class="section__title" data-i18n="services.title">Что я могу сделать для вас</h2>
+        </div>
+        <div class="services-grid">
+          <div class="service reveal">
+            <div class="service__icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/></svg>
+            </div>
+            <h3 data-i18n="s1.h">Лендинг под ключ</h3>
+            <p data-i18n="s1.p">Продающая страница для вашего бизнеса: салон, клиника, услуги. Дизайн, тексты, форма заявки — и клиент уже пишет вам.</p>
+          </div>
+          <div class="service reveal d1">
+            <div class="service__icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21.2 8.4c.5.38.8.97.8 1.6v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V10a2 2 0 0 1 .8-1.6l8-6a2 2 0 0 1 2.4 0l8 6Z"/><path d="m22 10-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 10"/></svg>
+            </div>
+            <h3 data-i18n="s2.h">Заявки в WhatsApp</h3>
+            <p data-i18n="s2.p">Онлайн-запись прямо с сайта: клиент выбирает время — вам приходит сообщение в WhatsApp. Уже работает в проде у клиента.</p>
+          </div>
+          <div class="service reveal d2">
+            <div class="service__icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
+            </div>
+            <h3 data-i18n="s3.h">Три языка</h3>
+            <p data-i18n="s3.p">Русский, казахский, английский — сайт говорит на языке вашего клиента. Переключение в один клик.</p>
+          </div>
+          <div class="service reveal d3">
+            <div class="service__icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z"/></svg>
+            </div>
+            <h3 data-i18n="s4.h">Анимации и вау-эффект</h3>
+            <p data-i18n="s4.p">Курсор-прожектор, видео-хиро, плавные появления — сайт, который хочется показать друзьям.</p>
+          </div>
+          <div class="service reveal d4">
+            <div class="service__icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            </div>
+            <h3 data-i18n="s5.h">Персональная страница</h3>
+            <p data-i18n="s5.p">Признание, приглашение, поздравление — личная страница с музыкой и анимацией. Подарок, которого нет больше ни у кого.</p>
+          </div>
+          <div class="service reveal d5">
+            <div class="service__icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg>
+            </div>
+            <h3 data-i18n="s6.h">Запуск и поддержка</h3>
+            <p data-i18n="s6.p">Домен, хостинг, публикация — беру на себя. Сайт выходит в интернет, а не остаётся макетом.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PROCESS ===== -->
+    <section class="section section--tight">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="section__label" data-i18n="process.label">// процесс</p>
+          <h2 class="section__title" data-i18n="process.title">Как мы работаем</h2>
+        </div>
+        <ol class="steps">
+          <li class="step reveal"><span class="step__num">01</span>
+            <h3 data-i18n="p1.h">Обсуждаем идею</h3><p data-i18n="p1.p">Пишете мне — созваниваемся или переписываемся. Понимаю задачу, предлагаю решение и называю срок.</p>
+          </li>
+          <li class="step reveal d1"><span class="step__num">02</span>
+            <h3 data-i18n="p2.h">Показываю дизайн</h3><p data-i18n="p2.p">Первая версия — уже через пару дней. Правим вместе, пока вам не понравится.</p>
+          </li>
+          <li class="step reveal d2"><span class="step__num">03</span>
+            <h3 data-i18n="p3.h">Запускаем</h3><p data-i18n="p3.p">Сайт в интернете, на вашем домене, с формами и интеграциями. Остаюсь на связи после запуска.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="about reveal">
+          <div class="about__text">
+            <p class="section__label" data-i18n="about.label">// обо мне</p>
+            <h2 class="section__title" data-i18n="about.title">Максат Акселеу</h2>
+            <p data-i18n="about.p1">Я — разработчик из Казахстана. Днём пишу backend-системы в крупном банке, где цена ошибки высока, — поэтому к вашему сайту отношусь так же серьёзно: он будет быстрым, надёжным и не развалится через месяц.</p>
+            <p data-i18n="about.p2">Сайты — моя вторая страсть. Мне важно не просто «сделать страницу», а чтобы она работала на вас: приводила заявки, впечатляла клиентов и была приятной в каждой детали.</p>
+            <ul class="about__stack" aria-label="Технологии">
+              <li>React</li><li>Next.js</li><li>Tailwind</li><li>Flutter</li><li>Supabase</li><li>Java / Kotlin</li>
+            </ul>
+          </div>
+          <div class="about__panel" aria-hidden="true">
+            <div class="terminal">
+              <div class="terminal__bar"><i></i><i></i><i></i><span>akseleu.dev</span></div>
+              <div class="terminal__body">
+                <p><span class="t-green">$</span> whoami</p>
+                <p class="t-out" data-i18n="t.who">максат · разработчик · алматы</p>
+                <p><span class="t-green">$</span> uptime</p>
+                <p class="t-out" data-i18n="t.up">банковские системы: 24/7 без сбоев</p>
+                <p><span class="t-green">$</span> deploy your-website</p>
+                <p class="t-out t-blue" data-i18n="t.dep">✓ готово. клиенты уже пишут вам</p>
+                <p><span class="t-green">$</span> <span class="cursor-blink">▍</span></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="section section--contact" id="contact">
+      <div class="container">
+        <div class="contact reveal">
+          <p class="section__label" data-i18n="contact.label">// контакты</p>
+          <h2 class="contact__title" data-i18n-html="contact.title">Есть идея?<br>Давайте сделаем её сайтом.</h2>
+          <p class="contact__sub" data-i18n="contact.sub">Напишите пару слов о задаче — отвечу в течение дня и подскажу, сколько это займёт.</p>
+          <div class="contact__actions">
+            <a href="mailto:maksatakseleu@gmail.com?subject=Хочу сайт" class="btn btn--primary btn--lg">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              maksatakseleu@gmail.com
+            </a>
+            <a href="https://t.me/AkseleuMaksat" target="_blank" rel="noopener" class="btn btn--ghost btn--lg">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.94 2.37a1.5 1.5 0 0 0-1.6-.22L2.7 9.83a1.4 1.4 0 0 0 .1 2.6l4.46 1.6 1.72 5.42a1.4 1.4 0 0 0 2.34.55l2.4-2.42 4.4 3.32a1.5 1.5 0 0 0 2.37-.9l3-16.2a1.5 1.5 0 0 0-.55-1.43ZM9.9 14.06l-.32 3.4-1.32-4.18 8.9-5.62a.35.35 0 0 1 .45.52Z"/></svg>
+              Telegram
+            </a>
+            <a href="https://www.instagram.com/maksatakseleu/" target="_blank" rel="noopener" class="btn btn--ghost btn--lg">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+              Instagram
+            </a>
+          </div>
+          <div class="contact__socials">
+            <a href="https://t.me/AkseleuMaksat" target="_blank" rel="noopener" aria-label="Telegram">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.94 2.37a1.5 1.5 0 0 0-1.6-.22L2.7 9.83a1.4 1.4 0 0 0 .1 2.6l4.46 1.6 1.72 5.42a1.4 1.4 0 0 0 2.34.55l2.4-2.42 4.4 3.32a1.5 1.5 0 0 0 2.37-.9l3-16.2a1.5 1.5 0 0 0-.55-1.43ZM9.9 14.06l-.32 3.4-1.32-4.18 8.9-5.62a.35.35 0 0 1 .45.52Z"/></svg>
+            </a>
+            <a href="https://github.com/AkseleuMaksat" target="_blank" rel="noopener" aria-label="GitHub">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55v-2.15c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.75 2.69 1.25 3.34.95.1-.74.4-1.25.72-1.53-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.05 0 0 .96-.31 3.15 1.18a10.9 10.9 0 0 1 5.74 0c2.19-1.49 3.15-1.18 3.15-1.18.62 1.59.23 2.76.11 3.05.73.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.38-5.25 5.67.41.35.78 1.05.78 2.12v3.14c0 .3.21.66.8.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+            </a>
+            <a href="https://www.linkedin.com/in/akseleu-maksat-48b05b275" target="_blank" rel="noopener" aria-label="LinkedIn">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.72v20.55C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.72C24 .77 23.2 0 22.22 0Z"/></svg>
+            </a>
+            <a href="https://www.instagram.com/maksatakseleu/" target="_blank" rel="noopener" aria-label="Instagram">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p data-i18n="footer.left">© 2026 Максат Акселеу · Алматы</p>
+      <p class="footer__made" data-i18n="footer.made">сделано руками, с душой</p>
+    </div>
+  </footer>
+
+  <script src="js/i18n.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
