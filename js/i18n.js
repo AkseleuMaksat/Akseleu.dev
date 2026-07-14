@@ -1,12 +1,12 @@
 // ===== Переводы: RU (по умолчанию) / KK / EN =====
 const I18N = {
   ru: {
-    'meta.title': 'Максат Акселеу — Я делаю сайты',
-    'meta.desc': 'Разработчик из Казахстана. Делаю лендинги, сайты-визитки и персональные страницы, которые приводят клиентов. RU / KZ / EN, онлайн-запись, WhatsApp-интеграции.',
+    'meta.title': 'Максат Акселеу — сайты, которые приводят клиентов',
+    'meta.desc': 'Разработчик из Казахстана. Делаю сайты и лендинги, которые приводят клиентов: онлайн-запись, заявки в WhatsApp, RU / KZ / EN. Живые проекты в портфолио.',
     'nav.work': 'Работы', 'nav.services': 'Услуги', 'nav.about': 'Обо мне', 'nav.cta': 'Обсудить проект',
     'hero.badge': 'Открыт к новым проектам',
-    'hero.t1': 'Я делаю', 'hero.t2': 'сайты',
-    'hero.sub': 'которые нравятся людям и приводят клиентов. Лендинги, визитки и персональные страницы — от идеи до запуска.',
+    'hero.t1': 'Сайты, которые', 'hero.t2': 'приводят клиентов',
+    'hero.sub': 'Лендинги для бизнеса с онлайн-записью и заявками в WhatsApp. От идеи до запуска — быстро и под ключ.',
     'hero.b1': 'Смотреть работы', 'hero.b2': 'Написать мне',
     'hero.s1': 'проектов сделано', 'hero.s2': 'языка: RU · KZ · EN', 'hero.s3v': '24ч', 'hero.s3': 'отвечаю быстро',
     'work.label': '// работы', 'work.title': 'Избранные проекты',
@@ -67,12 +67,12 @@ const I18N = {
   },
 
   kk: {
-    'meta.title': 'Мақсат Ақселеу — Мен сайт жасаймын',
-    'meta.desc': 'Қазақстандық әзірлеуші. Клиент әкелетін лендингтер, визитка-сайттар және жеке беттер жасаймын. RU / KZ / EN, онлайн жазылу, WhatsApp-интеграциялар.',
+    'meta.title': 'Мақсат Ақселеу — клиент әкелетін сайттар',
+    'meta.desc': 'Қазақстандық әзірлеуші. Клиент әкелетін сайттар мен лендингтер жасаймын: онлайн-жазылу, WhatsApp-өтінімдер, RU / KZ / EN. Портфолиода нақты жобалар.',
     'nav.work': 'Жұмыстар', 'nav.services': 'Қызметтер', 'nav.about': 'Мен туралы', 'nav.cta': 'Жобаны талқылау',
     'hero.badge': 'Жаңа жобаларға ашықпын',
-    'hero.t1': 'Мен сайт', 'hero.t2': 'жасаймын',
-    'hero.sub': 'адамдарға ұнайтын және клиент әкелетін сайттар. Лендинг, визитка және жеке беттер — идеядан іске қосуға дейін.',
+    'hero.t1': 'Клиент әкелетін', 'hero.t2': 'сайттар',
+    'hero.sub': 'Онлайн-жазылуы және WhatsApp-өтінімдері бар бизнес-лендингтер. Идеядан іске қосуға дейін — жылдам әрі дайын күйде.',
     'hero.b1': 'Жұмыстарды көру', 'hero.b2': 'Маған жазу',
     'hero.s1': 'жоба жасалды', 'hero.s2': 'тіл: RU · KZ · EN', 'hero.s3v': '24 сағ', 'hero.s3': 'жылдам жауап беремін',
     'work.label': '// жұмыстар', 'work.title': 'Таңдаулы жобалар',
@@ -133,12 +133,12 @@ const I18N = {
   },
 
   en: {
-    'meta.title': 'Maksat Akseleu — I build websites',
-    'meta.desc': 'Developer from Kazakhstan. I build landing pages, portfolio sites and personal pages that bring clients. RU / KZ / EN, online booking, WhatsApp integrations.',
+    'meta.title': 'Maksat Akseleu — websites that bring clients',
+    'meta.desc': 'Developer from Kazakhstan. I build websites and landing pages that bring clients: online booking, WhatsApp leads, RU / KZ / EN. Live projects in the portfolio.',
     'nav.work': 'Work', 'nav.services': 'Services', 'nav.about': 'About', 'nav.cta': 'Discuss a project',
     'hero.badge': 'Open to new projects',
-    'hero.t1': 'I build', 'hero.t2': 'websites',
-    'hero.sub': 'that people love and that bring clients. Landing pages, portfolios and personal pages — from idea to launch.',
+    'hero.t1': 'Websites that', 'hero.t2': 'bring clients',
+    'hero.sub': 'Business landing pages with online booking and WhatsApp leads. From idea to launch — fast and turnkey.',
     'hero.b1': 'See my work', 'hero.b2': 'Contact me',
     'hero.s1': 'projects delivered', 'hero.s2': 'languages: RU · KZ · EN', 'hero.s3v': '24h', 'hero.s3': 'fast replies',
     'work.label': '// work', 'work.title': 'Selected projects',
